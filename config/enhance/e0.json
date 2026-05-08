@@ -1,0 +1,11 @@
+{
+  "brightness": 1.0,
+  "contrast": 1.1,
+  "saturation": 1.0,
+  "sharpness": 1.35,
+  "gamma": 1.0,
+  "autocontrast": 0.3,
+  "blur": 0.0,
+  "denoise": 1,
+  "jpeg_quality": 100
+}

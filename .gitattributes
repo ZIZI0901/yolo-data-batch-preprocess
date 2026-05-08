@@ -1,0 +1,10 @@
+*.py text eol=lf working-tree-encoding=UTF-8
+*.md text eol=lf working-tree-encoding=UTF-8
+*.json text eol=lf working-tree-encoding=UTF-8
+*.txt text eol=lf working-tree-encoding=UTF-8
+*.bat text eol=crlf working-tree-encoding=UTF-8
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.bmp binary
+*.webp binary
