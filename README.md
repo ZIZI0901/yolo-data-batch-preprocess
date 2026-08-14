@@ -7,6 +7,8 @@
 - 将 YOLO 标签转换为 LabelMe JSON，便于人工检查。
 - 按图片文件名从旧数据集复制同名标签。
 
+这个仓库主要解决数据处理后标签仍需保持一致的问题。裁剪时会同步裁剪并重新归一化 detection 边界框和 segmentation 多边形，而不是只处理图片。
+
 ## 环境
 
 建议使用 Python 3.10 或更新版本。
@@ -107,6 +109,15 @@ config/enhance/e0.json
 
 可在 GUI 中保存新的配置，例如 `e1.json`。增强输出文件名会附加配置名前缀，例如 `image_e0.jpg`。
 
+## 测试
+
+```powershell
+pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+测试覆盖检测框裁剪与重新归一化、裁剪边界截断、YOLO 到 LabelMe 的转换，以及按文件名补齐标签。
+
 ## 仓库内容
 
 ```text
@@ -117,6 +128,8 @@ config/enhance/e0.json
 ├── labels_matching.py     # 按图片名复制匹配标签
 ├── config/enhance/e0.json # 默认增强配置
 ├── sample_folder/         # 最小示例数据
+├── tests/                 # 标签处理测试
+├── requirements-dev.txt   # 测试依赖
 └── new_data/.gitkeep      # 本地输出目录占位
 ```
 
