@@ -33,7 +33,7 @@ dataset_root/
     xxx.txt
 ```
 
-仓库中的 `sample_folder/` 是一个最小示例。`new_data/` 用作本地输出目录，默认已被 `.gitignore` 忽略，避免把生成图片和中间数据提交到 GitHub。
+仓库中的 `sample_folder/` 是一个最小示例。处理结果保存在 `new_data/`，其中生成的图片、标签和中间文件已加入 `.gitignore`。
 
 ## 使用方式
 
@@ -137,4 +137,4 @@ python -m pytest -q
 
 - 支持 `.jpg`、`.jpeg`、`.png`、`.bmp`、`.tif`、`.tiff`、`.webp`。
 - 裁剪脚本支持 YOLO detection 和 segmentation 标签。
-- 生成目录 `new_data/`、`check/`、虚拟环境和缓存文件不会提交。
+- `new_data/` 中的处理结果和 `check/` 中的检查文件已加入 `.gitignore`。
